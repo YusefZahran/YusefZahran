@@ -7,7 +7,7 @@
 
 ## Find me at: 
 [LinkedIn](https://linkedin.com/in/yusefzahran) |  [yusef.a.zahran@gmail.com](mailto:yusef.a.zahran@gmail.com)
-## Languages & Technologies
+## Languages, Technologies and Tools:
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50" title="C++" />
