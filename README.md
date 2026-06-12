@@ -1,7 +1,7 @@
 ## Hi there!!! 👋
 
 ### I'm Youssef, a Backend Developer
-- 👀 Interested in cybersecurity and best security coding pracitces!
+- 👀 Interested in cybersecurity and best security coding practices!
 - 🌱 Enthusistic about FOSS and contributing to open source projects
 - 🚀 C++ and node.js
 
